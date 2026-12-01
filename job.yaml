@@ -52,6 +52,8 @@ spec:
               readOnly: true
       hostPID: true
       restartPolicy: Never
+      nodeSelector:
+        node-role.kubernetes.io/control-plane: ""
       volumes:
         - name: var-lib-cni
           hostPath:
